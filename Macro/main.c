@@ -58,7 +58,7 @@ casenewlines
 #define isAlph(c)                                                              \
         ((((c) >= 'A') && ((c) <= 'Z')) || (((c) >= 'a') && ((c) <= 'z')))
 #define isNumber(c) (((c) >= '0') && ((c) <= '9'))
-#define isVarName(c) ((isAlph(c) || isNumber(c)) || (c) == '_')	/* TODO: first character shouldn't be number*/
+#define isVarName(c) ((isAlph(c) || isNumber(c)) || (c) == '_' || (c) == '.')	/* TODO: first character shouldn't be number*/
 #define isNewLine(c) ((c) == '\n' || (c) == '\r')
 
 #define isTrue(u, m) ((u) & (m))
